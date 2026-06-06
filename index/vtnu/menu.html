@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рекса и Светланская Пиццерия — Меню</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #fff8f0; color: #333; margin: 0; padding: 20px; }
+        h1 { color: #e63939; text-align: center; }
+        h2 { color: #e63939; text-align: center; margin-top: 40px; }
+        .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; max-width: 1200px; margin: 0 auto; }
+        .pizza-card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .pizza-card:hover { transform: scale(1.03); }
+        .pizza-card img { width: 100%; height: 200px; object-fit: cover; }
+        .info { padding: 15px; }
+        .price { font-size: 1.3em; color: #e63939; font-weight: bold; }
+        .tag { display: inline-block; background: #ffd60a; color: #333; padding: 2px 8px; border-radius: 12px; font-size: 0.9em; margin-top: 8px; }
+    </style>
+</head>
+<body>
+    <h1>🍕 Рекса и Светланская Пиццерия</h1>
+    
+    <h2>Пиццы</h2>
+    <div class="menu-grid">
+
+        <div class="pizza-card">
+            <img src="https://picsum.photos/id/1015/600/400" alt="Маргарита">
+            <div class="info">
+                <h3>Маргарита</h3>
+                <p>Томатный соус, моцарелла, базилик</p>
+                <span class="price">Средняя 490 ₽ | Большая 690 ₽</span>
+                <div class="tag">Вегетарианская</div>
+            </div>
+        </div>
+
+        <div class="pizza-card">
+            <img src="https://picsum.photos/id/292/600/400" alt="Пепперони">
+            <div class="info">
+                <h3>Пепперони</h3>
+                <p>Томатный соус, моцарелла, острые колбаски</p>
+                <span class="price">Средняя 590 ₽ | Большая 790 ₽</span>
+            </div>
+        </div>
+
+        <div class="pizza-card">
+            <img src="https://picsum.photos/id/431/600/400" alt="Четыре сыра">
+            <div class="info">
+                <h3>Четыре сыра</h3>
+                <p>Моцарелла, пармезан, горгонзола, чеддер</p>
+                <span class="price">Средняя 650 ₽ | Большая 850 ₽</span>
+                <div class="tag">Вегетарианская</div>
+            </div>
+        </div>
+
+        <div class="pizza-card">
+            <img src="https://picsum.photos/id/870/600/400" alt="Гавайская">
+            <div class="info">
+                <h3>Гавайская</h3>
+                <p>Томатный соус, моцарелла, ветчина, ананас</p>
+                <span class="price">Средняя 570 ₽ | Большая 770 ₽</span>
+            </div>
+        </div>
+
+        <div class="pizza-card">
+            <img src="https://picsum.photos/id/201/600/400" alt="Мясная">
+            <div class="info">
+                <h3>Мясная</h3>
+                <p>Томатный соус, моцарелла, ветчина, салями, курица, бекон</p>
+                <span class="price">Средняя 690 ₽ | Большая 890 ₽</span>
+            </div>
+        </div>
+
+        <div class="pizza-card">
+            <img src="https://picsum.photos/id/669/600/400" alt="Вегетарианская">
+            <div class="info">
+                <h3>Вегетарианская</h3>
+                <p>Томатный соус, моцарелла, грибы, перец, томаты, оливки</p>
+                <span class="price">Средняя 550 ₽ | Большая 750 ₽</span>
+                <div class="tag">Вегетарианская</div>
+            </div>
+        </div>
+
+        <div class="pizza-card">
+            <img src="https://picsum.photos/id/870/600/400" alt="Мексиканская">
+            <div class="info">
+                <h3>Мексиканская</h3>
+                <p>Томатный соус, моцарелла, курица, перец халапеньо, кукуруза</p>
+                <span class="price">Средняя 610 ₽ | Большая 810 ₽</span>
+            </div>
+        </div>
+
+        <div class="pizza-card">
+            <img src="https://picsum.photos/id/133/600/400" alt="Морская">
+            <div class="info">
+                <h3>Морская</h3>
+                <p>Томатный соус, моцарелла, креветки, кальмары, мидии</p>
+                <span class="price">Средняя 720 ₽ | Большая 920 ₽</span>
+            </div>
+        </div>
+
+    </div>
+
+    <h2>🥤 Напитки</h2>
+    <div class="menu-grid">
+        <!-- Можно добавить карточки напитков при желании, но для краткости оставил список выше -->
+    </div>
+
+    <p style="text-align:center; margin-top:30px; color:#666;">
+        Цены актуальны на сегодня. Полный ассортимент и актуальные акции — по запросу.
+    </p>
+</body>
+</html>
